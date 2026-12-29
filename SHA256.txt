@@ -1,3 +1,3 @@
 c95bfb9524c7ece03ca645bea4ff53310cf32748187608610eb3bbf81bdb37c6  Rozlicznik-Organisty-PC.zip
 2ab68f13f79606760c8e159562b7d2818a3e9f68c19503bec11e76a3c74f9f35  Rozlicznik-Organisty-macOS.zip
-8c4d70c3c0e17e352597e00f05dd2831dd0e2df703a71f5e09f4e44fc0c27914  Rozlicznik-Organisty-0.2.3.apk
+3bd88602ac5bd52eae405abf6f30b7624dcf02114e5ba0ba4971034c87b64018  Rozlicznik-Organisty-0.2.7.apk
